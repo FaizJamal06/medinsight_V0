@@ -1,0 +1,20 @@
+{
+  "python.defaultInterpreterPath": "${workspaceFolder}/backend/venv/Scripts/python.exe",
+  "python.analysis.extraPaths": [
+    "${workspaceFolder}/backend",
+    "${workspaceFolder}/backend/venv/Lib/site-packages"
+  ],
+  "python.analysis.typeCheckingMode": "basic",
+  "basedpyright.analysis.typeCheckingMode": "basic",
+  "basedpyright.analysis.autoImportCompletions": true,
+  "basedpyright.analysis.extraPaths": [
+    "${workspaceFolder}/backend",
+    "${workspaceFolder}/backend/venv/Lib/site-packages"
+  ],
+  "basedpyright.analysis.pythonVersion": "3.12",
+  "basedpyright.analysis.pythonPlatform": "Windows",
+  "basedpyright.analysis.diagnosticSeverityOverrides": {
+    "reportMissingImports": "warning"
+  }
+}
+
